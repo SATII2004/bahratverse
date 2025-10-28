@@ -1,0 +1,49 @@
+# ==================================
+# Node.js / React (frontend)
+# ==================================
+# Dependencies
+/frontend/node_modules/
+
+# Build output
+/frontend/dist/
+
+# Vite build cache
+/frontend/.vite/
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+
+# ==================================
+# Java / Spring Boot (backend)
+# ==================================
+# Compiled code
+/backend/target/
+/backend/build/
+
+# Package files
+*.jar
+*.war
+
+# Log files
+*.log
+
+
+# ==================================
+# IDE & Environment Files
+# ==================================
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ / VS Code
+.idea/
+.vscode/
+*.iml
+*.iws
+
+# OS-specific
+.DS_Store
+Thumbs.db
